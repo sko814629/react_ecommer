@@ -1,0 +1,49 @@
+.newletter{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+.newletter h1{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+.newletter p{
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #666;
+}
+.newletter .form
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+
+}
+.newletter .form button{
+    width: 100px;
+    height: 40px;
+    margin: 10px auto;
+    background-color: blue;
+    border: none;
+    border-radius: 20px;
+}
+.newletter .form input{
+   max-width: 400px;
+   width: 100%;
+    margin: 10px auto;
+    height: 40px;
+    outline: none;
+    border: 1px solid #ccc;
+   
+    border-radius: 20px;
+
+}

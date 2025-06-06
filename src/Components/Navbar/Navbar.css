@@ -21,7 +21,7 @@
 }
 
 .nav-menu li hr{
-   width: 80%;
+   width: 100%;
    height: 4px;
    background-color: red;
    position: absolute;
@@ -33,6 +33,8 @@
     display: flex;
     gap: 20px;
     align-items: center;
+    
+}.cart-box{
     position: relative;
 }
 .nav-login-cart button{

@@ -1,0 +1,59 @@
+.login{
+    width: 100%;
+    height: 100vh; 
+     background-color: antiquewhite
+    ;
+    padding-top: 100px;
+}
+.logicontent h1{
+    text-align: center;
+    font-size: 30px;
+    color: #000;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.login-field{
+    width: 550px;
+    height: 600px;
+    background-color: #fff;
+    margin: auto;
+    padding: 40px 60px;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+.login-field input{
+    width: 100%;
+    height: 50px;
+    border: 1px solid #5c5c5c;
+    outline: none;
+    padding: 0 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.login-field button{
+    width: 100%;
+    height: 50px;
+    background-color: #5c5c5c;
+    color: #fff;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.login-term span{
+    font-size: 14px;
+    color: red;
+}
+.login-agree{
+    display: flex;
+    align-items: center;
+    flex-direction :row;
+    gap: 10px;
+}
+.login-agree input{
+    width: 20px;
+}
