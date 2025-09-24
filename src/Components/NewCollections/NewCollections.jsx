@@ -49,54 +49,7 @@ const newCollectionData = [
       oldPrice: 34.99,
       image: C4
     } ,
-    //  {
-    //       id: 7,
-    //       name: "Men's Casual Shirt",
-    //       old_price: 1999,
-    //       new_price: 1499,
-    //       category: "Men",
-    //       image: p9 ,
-    //     },
-    //     {
-    //       id: 8,
-    //       name: "Women's Anarkali Kurta",
-    //       old_price: 2499,
-    //       new_price: 1799,
-    //       category: "Women",
-    //       image: p7 ,
-    //     },
-    //     {
-    //       id: 9,
-    //       name: "Boys' T-Shirt",
-    //       old_price: 899,
-    //       new_price: 699,
-    //       category: "Kids",
-    //       image: "https://images.unsplash.com/photo-1585386959984-a41552262d41?auto=format&fit=crop&w=600&q=80"
-    //     },
-    //     {
-    //       id: 10,
-    //       name: "Men's Formal Trousers",
-    //       old_price: 2299,
-    //       new_price: 1899,
-    //       category: "Men",
-    //       image: "https://images.unsplash.com/photo-1592878851074-e3f181b87058?auto=format&fit=crop&w=600&q=80"
-    //     },
-    //     {
-    //       id: 11,
-    //       name: "Women's Palazzo Pants",
-    //       old_price: 1599,
-    //       new_price: 1299,
-    //       category: "Women",
-    //       image: p8 ,
-    //     },
-    //     {
-    //       id: 12,
-    //       name: "Girls' Party Dress",
-    //       old_price: 1999,
-    //       new_price: 1499,
-    //       category: "Kids",
-    //       image: "https://images.unsplash.com/photo-1603252109303-2751441df6a1?auto=format&fit=crop&w=600&q=80"
-    //     }
+    
   ];
   
 const NewCollections = () => {

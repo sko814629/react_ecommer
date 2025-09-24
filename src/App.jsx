@@ -25,12 +25,12 @@ function App() {
           <Route path="/" element={<Shop />} />
           <Route path="/login" element={<LoginSign />} />
           <Route path="/product" element={<Product />} />
-          <Route path="/product/:productId" element={<Product />} />
-          <Route path="men" element={<ShopCategory category="Men" banner={men_banner} />}  />
-          <Route path="women" element={<ShopCategory category="Women"  banner={women_banner}/>} />
-          <Route path="kids" element={<ShopCategory  category="Kids"  banner={kids_banner}/>} />
-          // <Route path="/shop" element={<Shop />} />
-          // <Route path="/cart" element={<Cart />} />
+         <Route path="/product/:productId" element={<Product />} />
+
+          <Route path="/men" element={<ShopCategory category="Men" banner={men_banner} />}  />
+          <Route path="/women" element={<ShopCategory category="Women"  banner={women_banner}/>} />
+          <Route path="/kids" element={<ShopCategory  category="Kids"  banner={kids_banner}/>} />
+          <Route path="/cart" element={<Cart />} />
           {/* <Route path="/checkout" element={<Checkout />} /> */}
           {/* <Route path="/order" element={<Order />} /> */}
           {/* <Route path="/order/:id" element={<OrderDetails />} /> */}

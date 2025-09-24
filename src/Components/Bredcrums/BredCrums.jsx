@@ -5,7 +5,7 @@ const BredCrums = (props) => {
     const{product} = props;
   return (
     <div className='Bredcrums'>
-    Home  <FiArrowRight size={24} color="black" /> Shop  <FiArrowRight size={24} color="black" /> Men <FiArrowRight size={24} color="black" />Women  <FiArrowRight size={24} color="black" /> Kids  <FiArrowRight size={24} color="black" />
+    Home  <FiArrowRight size={18} color="black" /> Shop  <FiArrowRight size={18} color="black" /> {product.category} <FiArrowRight size={18} color="black" />{product.name}  <FiArrowRight size={24} color="black" /> 
    
     
     </div>
